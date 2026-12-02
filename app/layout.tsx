@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Khadz Burger",
+  title: "FOOD SHOP",
   description: "Fresh, juicy burgers made just for you 🍔",
 };
 

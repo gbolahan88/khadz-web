@@ -42,13 +42,13 @@ export function Header() {
         <Link href="/" className="inline-flex items-center gap-3">
           <Image
             className="flex h-10 w-10 items-center justify-center rounded-xl text-xl shadow-sm shadow-orange-500/25"
-            src="/Khadzlogo.png"
+            src="/Food logo.png"
             alt="Khadz Burger Logo"
             width={70}
             height={70}
           />
           <span className="text-base font-extrabold tracking-tight text-neutral-900 sm:text-lg">
-            Khadz <span className="text-[#f8a609]">Burger</span>
+            FOOD <span className="text-[#f8a609]">SHOP</span>
           </span>
         </Link>
 

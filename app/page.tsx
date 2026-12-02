@@ -1,4 +1,3 @@
-// app/page.tsx
 import { Suspense } from "react";
 import { getProducts } from "@/lib/products";
 import { Header } from "@/components/header";
@@ -21,7 +20,7 @@ export default function Home() {
           />
           <div className="relative max-w-xl">
             <p className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-orange-300">
-              Made fresh, made for you
+              Made with LOVE, Made for YOU...
             </p>
             <h1 className="text-3xl font-black tracking-tight sm:text-5xl">
               Your next favorite
